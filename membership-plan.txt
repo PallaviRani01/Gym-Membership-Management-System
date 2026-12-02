@@ -1,0 +1,19 @@
+GYM MEMBERSHIP PLAN
+
+1. Basic Plan
+   Duration: 1 Month
+   Price: Rs. 1000
+
+2. Standard Plan
+   Duration: 3 Months
+   Price: Rs. 2500
+
+3. Premium Plan
+   Duration: 6 Months
+   Price: Rs. 4500
+
+Features:
+- Gym access
+- Trainer assistance
+- Attendance tracking
+- Membership renewal
